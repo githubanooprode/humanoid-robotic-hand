@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.f3d binary
+*.stl binary
+*.STL binary
+*.step -text -diff linguist-generated
+*.png binary
+*.gif binary

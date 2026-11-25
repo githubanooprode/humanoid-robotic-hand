@@ -1,0 +1,9 @@
+# Slicer output
+*.gcode
+*.3mf
+*.bgcode
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
