@@ -2,6 +2,16 @@
 
 A humanoid hand on a lightweight arm, designed in Fusion 360 for 3D printing and standard MG996R hobby servos.
 
+![V1](versions/v1-direct-drive/images/overview.png)
+
+**Current version: [V1 · Direct drive](versions/v1-direct-drive/README.md)**
+
+## Versions
+
+| | Version | Key idea | Servos | Printed pieces | Finger drive |
+|:-:|---|---|:-:|:-:|---|
+| <a href="versions/v1-direct-drive/README.md"><img src="versions/v1-direct-drive/images/overview.png" width="110" alt="V1"></a> | **[V1 · Direct drive](versions/v1-direct-drive/README.md)** | A servo in every joint. | 12 | 35 | Tendon spool per finger |
+
 ## Goals
 
 - A human-like hand with a thumb and four fingers that can close around an object.
