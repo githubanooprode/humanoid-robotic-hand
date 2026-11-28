@@ -1,0 +1,17 @@
+name,expression,comment
+servo_L,40.7 mm,case length
+servo_W,20.0 mm,case width
+servo_ear_L,54 mm,length over ears
+servo_ear_t,2.6 mm,ear thickness (assumed)
+servo_ear_z,26.6 mm,case bottom to ear underside
+servo_top,36.6 mm,case bottom to case top
+servo_horn_top,47.6 mm,case bottom to horn top
+servo_shaft_off,10.5 mm,shaft to near case end (scaled from drawing)
+servo_hole_L,49.5 mm,"ear hole spacing, long (assumed)"
+servo_hole_W,10 mm,"ear hole spacing, short (assumed)"
+servo_clr,0.4 mm,clearance per side
+horn_D,20 mm,round horn diameter (assumed)
+elbow_crank_r,24 mm,"servo crank radius, elbow"
+elbow_lever_r,36 mm,lever radius on forearm
+shoulder_crank_r,20 mm,"servo crank radius, shoulder"
+shoulder_lever_r,40 mm,lever radius on upper arm
