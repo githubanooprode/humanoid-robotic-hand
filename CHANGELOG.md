@@ -2,6 +2,15 @@
 
 One entry per design version, newest first.
 
+## [V3 · Cords and steel](versions/v3-spring-free-cords/README.md)
+
+Driven both ways, no springs.
+
+- Servos: 9 (V2: 7)
+- Driven: shoulder, elbow, forearm rotation, wrist, 5 fingers
+- Finger drive: cords in steel sheaths, both ways
+- Printed: 46 pieces, 696 cm³ (V2: 33 pieces, 685 cm³)
+
 ## [V2 · Spring assisted](versions/v2-spring-assisted/README.md)
 
 Fewer servos, moved towards the base.

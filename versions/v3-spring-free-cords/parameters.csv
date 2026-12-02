@@ -1,0 +1,15 @@
+name,expression,comment
+servo_L,40.7 mm,MEASURE: case length
+servo_W,20 mm,MEASURE: case width
+servo_ear_L,54 mm,MEASURE: length over the ears
+servo_ear_t,2.6 mm,MEASURE: ear thickness
+servo_ear_z,26.6 mm,MEASURE: case bottom to underside of ears
+servo_top,36.6 mm,MEASURE: case height
+servo_horn_top,47.6 mm,MEASURE: case bottom to top of horn
+servo_shaft_off,10.5 mm,MEASURE: shaft centre to near case end
+servo_hole_L,49.5 mm,"MEASURE: ear hole spacing, long"
+servo_hole_W,10 mm,"MEASURE: ear hole spacing, short"
+servo_clr,0.4 mm,"gap around the case, each side"
+horn_D,20 mm,MEASURE: disc horn diameter (spec 1.2)
+shoulder_crank_r,29.5 mm,"shoulder crank radius, slot 27 to 29.5"
+elbow_crank_r,29.6 mm,"elbow crank radius, slot 28 to 29.6"
