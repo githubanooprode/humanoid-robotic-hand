@@ -2,6 +2,15 @@
 
 One entry per design version, newest first.
 
+## [V4 · Printed parts only](versions/v4-printed-parts-only/README.md)
+
+Only printed parts, servos and M3 screws.
+
+- Servos: 9 (V3: 9)
+- Driven: shoulder, elbow, forearm rotation, wrist, thumb, 4 fingers
+- Finger drive: printed push-pull strips
+- Printed: 51 pieces, 1149 cm³ (V3: 46 pieces, 696 cm³)
+
 ## [V3 · Cords and steel](versions/v3-spring-free-cords/README.md)
 
 Driven both ways, no springs.

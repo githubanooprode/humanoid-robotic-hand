@@ -2,9 +2,9 @@
 
 A humanoid hand on a lightweight arm, designed in Fusion 360 for 3D printing and standard MG996R hobby servos.
 
-![V3](versions/v3-spring-free-cords/images/overview.png)
+![V4](versions/v4-printed-parts-only/images/overview.png)
 
-**Current version: [V3 · Cords and steel](versions/v3-spring-free-cords/README.md)**
+**Current version: [V4 · Printed parts only](versions/v4-printed-parts-only/README.md)**
 
 ## Versions
 
@@ -13,6 +13,7 @@ A humanoid hand on a lightweight arm, designed in Fusion 360 for 3D printing and
 | <a href="versions/v1-direct-drive/README.md"><img src="versions/v1-direct-drive/images/overview.png" width="110" alt="V1"></a> | **[V1 · Direct drive](versions/v1-direct-drive/README.md)** | A servo in every joint. | 12 | 35 | Tendon spool per finger |
 | <a href="versions/v2-spring-assisted/README.md"><img src="versions/v2-spring-assisted/images/overview.png" width="110" alt="V2"></a> | **[V2 · Spring assisted](versions/v2-spring-assisted/README.md)** | Fewer servos, moved towards the base. | 7 | 33 | Tendon spool, elastic return |
 | <a href="versions/v3-spring-free-cords/README.md"><img src="versions/v3-spring-free-cords/images/overview.png" width="110" alt="V3"></a> | **[V3 · Cords and steel](versions/v3-spring-free-cords/README.md)** | Driven both ways, no springs. | 9 | 46 | Cords in steel sheaths, both ways |
+| <a href="versions/v4-printed-parts-only/README.md"><img src="versions/v4-printed-parts-only/images/overview.png" width="110" alt="V4"></a> | **[V4 · Printed parts only](versions/v4-printed-parts-only/README.md)** | Only printed parts, servos and M3 screws. | 9 | 51 | Printed push-pull strips |
 
 ## Goals
 
