@@ -2,6 +2,17 @@
 
 One entry per design version, newest first.
 
+## [V5 · Free palm](versions/v5-free-palm/README.md)
+
+Thumb servo out of the palm, clamp on top.
+
+- Servos: 8 (V4: 9)
+- Driven: shoulder, elbow, forearm rotation, thumb, 4 fingers
+- Finger drive: printed push-pull strips
+- Printed: 45 pieces, 1159 cm³ (V4: 51 pieces, 1149 cm³)
+- New parts: `Thumb_Shaft`
+- Removed parts: `Finger_Lock`, `Strip_Wrist`, `Wrist_Block`, `Wrist_Cheek`, `Wrist_Crank`
+
 ## [V4 · Printed parts only](versions/v4-printed-parts-only/README.md)
 
 Only printed parts, servos and M3 screws.
