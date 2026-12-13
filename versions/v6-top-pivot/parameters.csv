@@ -1,0 +1,45 @@
+name,expression,comment
+case_l,40.7 mm,MEASURE: case length
+case_w,20 mm,MEASURE: case width
+case_h,36.6 mm,MEASURE: case height without boss
+ear_l,54 mm,MEASURE: length over the ears
+ear_lo,26.6 mm,MEASURE: case bottom to underside of ears
+ear_hi,29.2 mm,MEASURE: case bottom to top of ears
+shaft_from_centre,9.85 mm,MEASURE: shaft axis to middle of case
+boss_r,6.5 mm,"MEASURE: round boss at the shaft, radius. Stop if boss_top is over 39.5"
+boss_top,39 mm,MEASURE: case bottom to top of boss
+spline_r,3 mm,MEASURE
+spline_top,43 mm,MEASURE
+hub_r,4.5 mm,MEASURE: horn hub radius. Stop if over 5.0
+horn_lo,45.1 mm,MEASURE: case bottom to underside of horn arms
+horn_top,47.6 mm,MEASURE: case bottom to top of horn
+lead,8 mm,free length for the lead at the case end
+hole_l,49.5 mm,MEASURE: ear hole spacing along the case
+hole_w,10 mm,MEASURE: ear hole spacing across
+horn_arm_w,5.6 mm,"MEASURE: width of a horn arm. Not in the spec, assumed"
+horn_arm_l,16 mm,"MEASURE: horn arm from the centre. Not in the spec, assumed"
+horn_arm_short,13 mm,arm length left on small and wrist cranks after trimming
+horn_arm_elbow,7.8 mm,"arm length left on the elbow horn, both sides"
+pilot_r,1 mm,"pilot for servo bag screws, radius. Assumed"
+servo_gap,0.2 mm,"case in window, total"
+horn_gap,0.2 mm,"horn in pocket, total"
+fit_fixed,0.2 mm,"fixed fits, total"
+fit_pin8,0.3 mm,"pins 8 and 10, on diameter"
+fit_j12,0.35 mm,"arm and wrist journals, on diameter"
+fit_base,0.3 mm,"finger base journals, on diameter"
+fit_small,0.3 mm,"lever and coupling pins, on diameter"
+fit_slot,0.4 mm,guided pin in slot
+fit_disc,0.6 mm,"roll disc in saddle, on diameter"
+gap_disc,0.4 mm,"roll disc, each side"
+m3_hole,3.4 mm,M3 clearance hole
+nut_af,5.8 mm,M3 locknut pocket across flats
+nut_h,4.3 mm,M3 locknut slot height
+upper_arm,95 mm,shoulder axis to elbow axis
+shoulder_lever_r,42 mm,
+elbow_lever_r,33 mm,
+shoulder_crank_r,17.8 mm,
+elbow_crank_r,27.3 mm,
+finger_crank_r,9.5 mm,
+thumb_hex,9 mm,thumb shaft hexagon across flats
+elbow_strip_l,sqrt(( upper_arm + elbow_lever_r * cos(87.6 deg) - 10 mm - elbow_crank_r * cos(97.9 deg) ) ^ 2 + ( elbow_lever_r * sin(87.6 deg) - 53 mm + elbow_crank_r * sin(97.9 deg) ) ^ 2),"pin to pin, follows the levers"
+shoulder_strip_l,sqrt(( shoulder_lever_r * cos(7.1 deg) - shoulder_crank_r * cos(37.1 deg) ) ^ 2 + ( shoulder_lever_r * sin(7.1 deg) - 50 mm - shoulder_crank_r * sin(37.1 deg) ) ^ 2),"pin to pin, follows the levers"

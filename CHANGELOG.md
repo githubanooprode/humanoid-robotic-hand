@@ -2,6 +2,17 @@
 
 One entry per design version, newest first.
 
+## [V6 · Top pivot](versions/v6-top-pivot/README.md)
+
+Shoulder at the top, counterweight gone.
+
+- Servos: 8 (V5: 8)
+- Driven: shoulder, elbow, forearm rotation, thumb, 4 fingers
+- Finger drive: printed push-pull strips
+- Printed: 45 pieces, 944 cm³ (V5: 45 pieces, 1159 cm³)
+- New parts: `Biceps_Block`
+- Removed parts: `Tail_Block`
+
 ## [V5 · Free palm](versions/v5-free-palm/README.md)
 
 Thumb servo out of the palm, clamp on top.
