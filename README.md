@@ -2,9 +2,9 @@
 
 A humanoid hand on a lightweight arm, designed in Fusion 360 for 3D printing and standard MG996R hobby servos.
 
-![V6](versions/v6-top-pivot/images/overview.png)
+![V7](versions/v7-separate-joints/images/overview.png)
 
-**Current version: [V6 · Top pivot](versions/v6-top-pivot/README.md)**
+**Current version: [V7 · Separate joints](versions/v7-separate-joints/README.md)**
 
 ## Versions
 
@@ -16,6 +16,7 @@ A humanoid hand on a lightweight arm, designed in Fusion 360 for 3D printing and
 | <a href="versions/v4-printed-parts-only/README.md"><img src="versions/v4-printed-parts-only/images/overview.png" width="110" alt="V4"></a> | **[V4 · Printed parts only](versions/v4-printed-parts-only/README.md)** | Only printed parts, servos and M3 screws. | 9 | 51 | Printed push-pull strips |
 | <a href="versions/v5-free-palm/README.md"><img src="versions/v5-free-palm/images/overview.png" width="110" alt="V5"></a> | **[V5 · Free palm](versions/v5-free-palm/README.md)** | Thumb servo out of the palm, clamp on top. | 8 | 45 | Printed push-pull strips |
 | <a href="versions/v6-top-pivot/README.md"><img src="versions/v6-top-pivot/images/overview.png" width="110" alt="V6"></a> | **[V6 · Top pivot](versions/v6-top-pivot/README.md)** | Shoulder at the top, counterweight gone. | 8 | 45 | Printed push-pull strips |
+| <a href="versions/v7-separate-joints/README.md"><img src="versions/v7-separate-joints/images/overview.png" width="110" alt="V7"></a> | **[V7 · Separate joints](versions/v7-separate-joints/README.md)** | Three clear arm joints, and the wrist bends again. | 8 | 51 | Printed push-pull strips |
 
 ## Goals
 

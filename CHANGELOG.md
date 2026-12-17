@@ -2,6 +2,17 @@
 
 One entry per design version, newest first.
 
+## [V7 · Separate joints](versions/v7-separate-joints/README.md)
+
+Three clear arm joints, and the wrist bends again.
+
+- Servos: 8 (V6: 8)
+- Driven: shoulder, elbow, wrist, thumb, 4 fingers
+- Finger drive: printed push-pull strips
+- Printed: 51 pieces, 872 cm³ (V6: 45 pieces, 944 cm³)
+- New parts: `Elbow_Yoke_L`, `Elbow_Yoke_R`, `Strip_Wrist`, `Thumb_Cross`, `Thumb_Fork`, `Wrist_Block_Back`, `Wrist_Block_Palm_Side`, `Wrist_Cheek`, `Wrist_Crank`, `Wrist_Pin`
+- Removed parts: `Roll_Disc`, `Root_Bar`, `Root_Side`
+
 ## [V6 · Top pivot](versions/v6-top-pivot/README.md)
 
 Shoulder at the top, counterweight gone.
