@@ -2,6 +2,17 @@
 
 One entry per design version, newest first.
 
+## [V8 · String driven](versions/v8-string-driven/README.md)
+
+Strips replaced by strings.
+
+- Servos: 8 (V7: 8)
+- Driven: shoulder, elbow, wrist, thumb, 4 fingers
+- Finger drive: two strings per finger
+- Printed: 38 pieces, 898 cm³ (V7: 51 pieces, 872 cm³)
+- New parts: `Finger_Wheel`, `Thumb_Wheel`, `Wrist_Guide_Back`, `Wrist_Guide_Palm_Side`
+- Removed parts: `Coupling`, `Finger_Link_Inner`, `Finger_Link_Outer`, `Small_Crank`, `Strip_Index`, `Strip_Little`, `Strip_Middle`, `Strip_Ring`, `Thumb_Cross`, `Thumb_Fork`, `Wrist_Block_Back`, `Wrist_Block_Palm_Side`
+
 ## [V7 · Separate joints](versions/v7-separate-joints/README.md)
 
 Three clear arm joints, and the wrist bends again.
