@@ -2,9 +2,9 @@
 
 A humanoid hand on a lightweight arm, designed in Fusion 360 for 3D printing and standard MG996R hobby servos.
 
-![V8](versions/v8-string-driven/images/overview.png)
+![V9](versions/v9-string-and-rubber-band/images/overview.png)
 
-**Current version: [V8 · String driven](versions/v8-string-driven/README.md)**
+**Current version: [V9 · String and rubber band](versions/v9-string-and-rubber-band/README.md)**
 
 ## Versions
 
@@ -18,6 +18,7 @@ A humanoid hand on a lightweight arm, designed in Fusion 360 for 3D printing and
 | <a href="versions/v6-top-pivot/README.md"><img src="versions/v6-top-pivot/images/overview.png" width="110" alt="V6"></a> | **[V6 · Top pivot](versions/v6-top-pivot/README.md)** | Shoulder at the top, counterweight gone. | 8 | 45 | Printed push-pull strips |
 | <a href="versions/v7-separate-joints/README.md"><img src="versions/v7-separate-joints/images/overview.png" width="110" alt="V7"></a> | **[V7 · Separate joints](versions/v7-separate-joints/README.md)** | Three clear arm joints, and the wrist bends again. | 8 | 51 | Printed push-pull strips |
 | <a href="versions/v8-string-driven/README.md"><img src="versions/v8-string-driven/images/overview.png" width="110" alt="V8"></a> | **[V8 · String driven](versions/v8-string-driven/README.md)** | Strips replaced by strings. | 8 | 38 | Two strings per finger |
+| <a href="versions/v9-string-and-rubber-band/README.md"><img src="versions/v9-string-and-rubber-band/images/overview.png" width="110" alt="V9"></a> | **[V9 · String and rubber band](versions/v9-string-and-rubber-band/README.md)** | One string closes, a rubber band opens. | 8 | 38 | One string, one rubber band |
 
 ## Goals
 

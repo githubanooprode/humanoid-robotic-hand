@@ -2,6 +2,15 @@
 
 One entry per design version, newest first.
 
+## [V9 · String and rubber band](versions/v9-string-and-rubber-band/README.md)
+
+One string closes, a rubber band opens.
+
+- Servos: 8 (V8: 8)
+- Driven: shoulder, elbow, wrist, thumb, 4 fingers
+- Finger drive: one string, one rubber band
+- Printed: 38 pieces, 882 cm³ (V8: 38 pieces, 898 cm³)
+
 ## [V8 · String driven](versions/v8-string-driven/README.md)
 
 Strips replaced by strings.
