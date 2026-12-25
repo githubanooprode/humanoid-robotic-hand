@@ -4,7 +4,7 @@
 
 **A 3D-printable hand and arm. Eight hobby servos, five strings, a few rubber bands.**
 
-![Design](https://img.shields.io/badge/design-V9-c4532d) ![CAD](https://img.shields.io/badge/CAD-Fusion%20360-2b2b2b) ![Servos](https://img.shields.io/badge/servos-8%20×%20MG996R-1f2a44) ![Stage](https://img.shields.io/badge/stage-CAD%20prototype-8a8a8a)
+![Design](https://img.shields.io/badge/design-V9-c4532d) ![CAD](https://img.shields.io/badge/CAD-Fusion%20360-2b2b2b) ![Servos](https://img.shields.io/badge/servos-8%20×%20MG996R-1f2a44) ![Stage](https://img.shields.io/badge/stage-CAD%20prototype-8a8a8a) [![License](https://img.shields.io/badge/license-CC%20BY%204.0-4c8c4a)](LICENSE)
 
 <img src="docs/images/hero.png" width="880" alt="V9 arm and hand">
 
@@ -117,6 +117,7 @@ docs/
   build-guide.md     shopping list, print directions, assembly order
   images/
 CHANGELOG.md         the nine versions in short
+LICENSE              CC BY 4.0
 ```
 
 Every version also has a Git tag, `v1` to `v9`.
@@ -128,6 +129,12 @@ Every version also has a Git tag, `v1` to `v9`.
 - [ ] Print and assemble V9
 - [ ] Choose string and rubber bands by testing the grip
 - [ ] Add servo control electronics and software
+
+## License
+
+The design files, images and documentation are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You may print, change and share them, also commercially, as long as you give credit, link to the license and say what you changed.
+
+Suggested credit: *"Humanoid Robotic Hand" by Anoop Rode, CC BY 4.0, https://github.com/githubanooprode/humanoid-robotic-hand*
 
 ## About this history
 
