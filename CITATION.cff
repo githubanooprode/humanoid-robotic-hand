@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use or build on this design, please cite it as below."
+title: "Humanoid Robotic Hand: a 3D-printable hand and arm driven by eight hobby servos"
+type: software
+authors:
+  - family-names: Rode
+    given-names: Anoop
+version: "9.0"
+date-released: 2027-01-01
+license: CC-BY-NC-SA-4.0
+repository-code: "https://github.com/githubanooprode/humanoid-robotic-hand"
+url: "https://github.com/githubanooprode/humanoid-robotic-hand"
+abstract: >-
+  A humanoid hand on a lightweight arm, designed in Fusion 360 for 3D printing.
+  Eight MG996R hobby servos drive the shoulder, elbow, wrist, thumb and four
+  fingers. Each finger is closed by one string and opened by a rubber band.
+  The repository contains all nine design versions with CAD, STL files and the
+  reasons for each change.
+keywords:
+  - robotic hand
+  - humanoid
+  - 3D printing
+  - underactuated
+  - tendon-driven
+  - mechatronics
